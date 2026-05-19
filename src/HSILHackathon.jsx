@@ -806,10 +806,10 @@ const challenges = [
 ];
 
 const timelineItems = [
-  { date: "Apr 9\u201310", name: "Hackathon", desc: "Hub Judging \u00b7 ~50 teams", icon: Zap, active: true },
+  { date: "Apr 9\u201310", name: "Hackathon", desc: "Hub Judging \u00b7 ~50 teams", icon: Zap, active: false },
   { date: "Apr 20 \u2013 May 1", name: "Bootcamp I", desc: "HSIL Judging \u00b7 20 teams", icon: Target, active: false },
   { date: "May 4\u201315", name: "Bootcamp II", desc: "Global Judging \u00b7 10 teams", icon: Rocket, active: false },
-  { date: "May 18 \u2013 Jun 12", name: "Venture Immersion", desc: "4-week intensive \u00b7 10 teams", icon: Microscope, active: false },
+  { date: "May 18 \u2013 Jun 12", name: "Venture Immersion", desc: "4-week intensive \u00b7 10 teams", icon: Microscope, active: true },
   { date: "Jun 19", name: "Demo Day", desc: "Pitch to investors", icon: Trophy, active: false },
 ];
 
